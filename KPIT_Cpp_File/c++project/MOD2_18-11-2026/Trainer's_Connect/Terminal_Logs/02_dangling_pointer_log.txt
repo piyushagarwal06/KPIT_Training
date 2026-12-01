@@ -1,0 +1,6 @@
+Value before delete: 100
+Pointer set to nullptr after delete
+This avoids dangling pointer issues
+
+Compilation: Successful
+Execution: Successful

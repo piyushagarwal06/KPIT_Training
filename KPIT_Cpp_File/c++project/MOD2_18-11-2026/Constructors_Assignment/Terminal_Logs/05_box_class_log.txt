@@ -1,0 +1,13 @@
+Default constructor:
+Length: 0, Breadth: 0, Height: 0
+
+Parameterized constructor:
+Length: 5, Breadth: 3, Height: 2
+Volume: 30
+
+Copy constructor:
+Length: 5, Breadth: 3, Height: 2
+Volume: 30
+
+Compilation: Successful
+Execution: Successful

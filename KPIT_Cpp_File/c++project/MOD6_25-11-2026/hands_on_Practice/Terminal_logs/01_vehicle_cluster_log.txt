@@ -1,0 +1,20 @@
+speed        : 0 kmph
+rpm          : 0
+fuel level   : 0 %
+driving mode : parked
+engine temp  : 30 C
+
+speed        : 60 kmph
+rpm          : 2100
+fuel level   : 45.5 %
+driving mode : eco
+engine temp  : 88 C
+
+speed        : 110 kmph
+rpm          : 4200
+fuel level   : 18 %
+driving mode : sport
+engine temp  : 102.5 C
+
+Compilation: Successful
+Execution: Successful

@@ -1,0 +1,6 @@
+Numbers: 6 and 4
+Sum = 10
+Product = 24
+
+Compilation: Successful
+Execution: Successful

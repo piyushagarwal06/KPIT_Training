@@ -1,0 +1,11 @@
+normal division
+10 / 5 = 2
+
+division by zero without handling would crash the program
+so we check and throw an exception
+
+caught : division by zero is not allowed
+program continues after the catch block
+
+Compilation: Successful
+Execution: Successful

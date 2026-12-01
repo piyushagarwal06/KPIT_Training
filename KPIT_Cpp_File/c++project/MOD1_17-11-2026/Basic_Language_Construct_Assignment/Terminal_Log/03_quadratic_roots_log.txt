@@ -1,0 +1,6 @@
+Enter coefficients a, b and c: Roots are real and distinct
+Root 1 = 3
+Root 2 = 2
+
+Compilation: Successful
+Execution: Successful

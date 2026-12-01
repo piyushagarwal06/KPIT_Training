@@ -1,0 +1,8 @@
+Enter array size: Enter 5 elements: Sum = 95
+Average = 19
+Minimum = 5
+Maximum = 40
+Reversed array: 15 40 5 25 10
+
+Compilation: Successful
+Execution: Successful

@@ -1,0 +1,16 @@
+Room status
+Room 301 (Deluxe) | tariff 4500.00 per day | status free | days 0 | bill 0.00
+Room 302 (Suite) | tariff 8200.00 per day | status free | days 0 | bill 0.00
+Room 303 (Standard) | tariff 2600.00 per day | status free | days 0 | bill 0.00
+Book room 301 for 3 days -> confirmed
+Book room 301 again for 2 days -> rejected
+Book room 302 for 0 days -> rejected
+Book room 302 for 5 days -> confirmed
+Tariff change of booked room 302 -> rejected
+Cancel room 302 -> cancelled
+Tariff change of free room 302 -> accepted
+Room status after operations
+Room 301 (Deluxe) | tariff 4500.00 per day | status booked | days 3 | bill 13500.00
+Room 302 (Suite) | tariff 9000.00 per day | status free | days 0 | bill 0.00
+Room 303 (Standard) | tariff 2600.00 per day | status free | days 0 | bill 0.00
+Room 301 booked days: 3 | booked: yes

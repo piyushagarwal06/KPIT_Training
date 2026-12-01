@@ -1,0 +1,8 @@
+int division: 3
+float division using static_cast: 3.5
+float value: 9.85
+After static_cast to int: 9
+char 'A' to int: 65
+
+Compilation: Successful
+Execution: Successful

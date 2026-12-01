@@ -1,0 +1,10 @@
+balance = 5000
+
+withdrawn 2000
+balance = 3000
+
+caught LowBalance : withdrawal amount is more than the balance
+account is still usable
+
+Compilation: Successful
+Execution: Successful

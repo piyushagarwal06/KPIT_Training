@@ -1,0 +1,9 @@
+House built
+Room 1
+Room 2
+House destroyed
+Room 2 closed
+Room 1 closed
+
+Compilation: Successful
+Execution: Successful

@@ -1,0 +1,18 @@
+multilevel : A -> B -> C
+A constructor
+B constructor
+C constructor
+C destructor
+B destructor
+A destructor
+
+multiple : X, Y -> Z
+X constructor
+Y constructor
+Z constructor
+Z destructor
+Y destructor
+X destructor
+
+Compilation: Successful
+Execution: Successful

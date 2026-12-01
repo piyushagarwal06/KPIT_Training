@@ -1,0 +1,14 @@
+Default constructor:
+City: Unknown
+Temperature: 0 C
+Humidity: 0 %
+Pressure: 0 hPa
+
+Parameterized constructor:
+City: Pune
+Temperature: 32.5 C
+Humidity: 68 %
+Pressure: 1013 hPa
+
+Compilation: Successful
+Execution: Successful

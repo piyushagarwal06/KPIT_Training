@@ -1,0 +1,5 @@
+Enter two numbers: GCD of 24 and 36: 12
+LCM of 24 and 36: 72
+
+Compilation: Successful
+Execution: Successful

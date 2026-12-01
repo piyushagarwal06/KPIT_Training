@@ -1,0 +1,13 @@
+Default constructor:
+Point: (0, 0)
+
+Parameterized constructor:
+Point: (3, 4)
+Distance from origin: 5
+Quadrant: 1
+
+Copy constructor:
+Point: (3, 4)
+
+Compilation: Successful
+Execution: Successful

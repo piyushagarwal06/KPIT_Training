@@ -1,0 +1,14 @@
+Shopping cart
+Item 401 (Monitor) | unit price 12500.00 | quantity 2 | sub total 25000.00 | gst 4500.00 | payable 29500.00
+Item 402 (Mouse) | unit price 650.00 | quantity 5 | sub total 3250.00 | gst 585.00 | payable 3835.00
+Item 403 (HDMI Cable) | unit price 320.50 | quantity 4 | sub total 1282.00 | gst 230.76 | payable 1512.76
+Cart payable: 34847.76
+Quantity update to 3 for item 401 -> accepted
+Quantity update to -2 for item 401 -> rejected
+Unit price update to 599.00 for item 402 -> accepted
+Unit price update to -10.00 for item 402 -> rejected
+Cart after updates
+Item 401 (Monitor) | unit price 12500.00 | quantity 3 | sub total 37500.00 | gst 6750.00 | payable 44250.00
+Item 402 (Mouse) | unit price 599.00 | quantity 5 | sub total 2995.00 | gst 539.10 | payable 3534.10
+Item 403 (HDMI Cable) | unit price 320.50 | quantity 4 | sub total 1282.00 | gst 230.76 | payable 1512.76
+Item 403 details: code 403 name HDMI Cable unit price 320.50 quantity 4

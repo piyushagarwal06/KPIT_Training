@@ -1,0 +1,13 @@
+savings : Ravi balance = 10000 interest = 4.5 %
+deposited 1000
+withdrawn 3000 from savings
+savings : Ravi balance = 8000 interest = 4.5 %
+
+credit : Meena balance = 2000 limit = 5000
+deposited 1000
+withdrawn 3000 from credit
+credit : Meena balance = 0 limit = 5000
+
+
+Compilation: Successful
+Execution: Successful

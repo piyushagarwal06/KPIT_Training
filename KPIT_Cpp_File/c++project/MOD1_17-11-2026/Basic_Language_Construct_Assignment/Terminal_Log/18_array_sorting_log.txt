@@ -1,0 +1,4 @@
+Enter number of elements: Enter elements: Sorted array: 11 12 22 25 34 64
+
+Compilation: Successful
+Execution: Successful

@@ -1,0 +1,11 @@
+Principal = 1000, Rate = 5% (default), Time = 2 yrs (default)
+Simple Interest = 100
+
+Principal = 1000, Rate = 8%, Time = 2 yrs (default)
+Simple Interest = 160
+
+Principal = 1000, Rate = 10%, Time = 3 yrs
+Simple Interest = 300
+
+Compilation: Successful
+Execution: Successful

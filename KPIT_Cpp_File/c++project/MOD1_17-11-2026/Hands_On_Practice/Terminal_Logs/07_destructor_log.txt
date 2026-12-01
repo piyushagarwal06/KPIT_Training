@@ -1,0 +1,6 @@
+Constructor called
+Inside main function
+Destructor called
+
+Compilation: Successful
+Execution: Successful

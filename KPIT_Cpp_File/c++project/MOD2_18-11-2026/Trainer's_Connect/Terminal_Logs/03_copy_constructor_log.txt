@@ -1,0 +1,6 @@
+Original: Roll No: 10, Name: Rahul
+Copy constructor called
+Copied: Roll No: 10, Name: Rahul
+
+Compilation: Successful
+Execution: Successful

@@ -1,0 +1,17 @@
+Minimum Balance: 1000
+
+Account ID: 101
+Name: Rahul
+Balance: 5000
+
+Balance below minimum. Set to: 1000
+Account ID: 102
+Name: Anjali
+Balance: 1000
+
+Account ID: 103
+Name: Suresh
+Balance: 8000
+
+Compilation: Successful
+Execution: Successful

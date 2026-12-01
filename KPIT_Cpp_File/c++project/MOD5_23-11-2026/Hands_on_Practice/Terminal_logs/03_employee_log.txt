@@ -1,0 +1,19 @@
+emp id     : 0
+name       : unknown
+experience : 0 years
+salary     : 0
+
+emp id     : 501
+name       : Suresh
+experience : 4 years
+salary     : 45000
+Suresh earns 540000 per year
+
+emp id     : 502
+name       : Priya
+experience : 7 years
+salary     : 62000
+Priya earns 744000 per year
+
+Compilation: Successful
+Execution: Successful

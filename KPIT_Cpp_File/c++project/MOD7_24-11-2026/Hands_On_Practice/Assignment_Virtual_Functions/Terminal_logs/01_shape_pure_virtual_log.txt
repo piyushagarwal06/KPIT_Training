@@ -1,0 +1,6 @@
+rectangle 4 x 3
+area = 12
+perimeter = 14
+
+Compilation: Successful
+Execution: Successful

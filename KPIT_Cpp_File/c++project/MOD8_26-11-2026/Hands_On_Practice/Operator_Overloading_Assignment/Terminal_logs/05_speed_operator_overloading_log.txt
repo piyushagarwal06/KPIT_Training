@@ -1,0 +1,9 @@
+s1 = 60 kmph
+s2 = 45 kmph
+s1 + s2 = 105 kmph
+s1 - s2 = 15 kmph
+s1 == s2 ? 0
+s1 > s2 ? 1
+
+Compilation: Successful
+Execution: Successful

@@ -1,0 +1,16 @@
+1. Matrix Addition
+2. Matrix Multiplication
+3. Trace of Matrix
+4. Transpose of Matrix
+5. Generate Identity Matrix
+6. Check Identity Matrix
+7. Generate Null Matrix
+8. Check Null Matrix
+Enter your choice: Enter rows and columns: Enter first matrix:
+Enter second matrix:
+Sum Matrix:
+6 8 
+10 12
+
+Compilation: Successful
+Execution: Successful

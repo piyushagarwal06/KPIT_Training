@@ -1,0 +1,17 @@
+Default constructor:
+Roll Number: 0
+Name: Unknown
+Score: 0
+
+Parameterized constructor:
+Roll Number: 21
+Name: Anjali
+Score: 88.5
+
+Copy constructor:
+Roll Number: 21
+Name: Anjali
+Score: 88.5
+
+Compilation: Successful
+Execution: Successful

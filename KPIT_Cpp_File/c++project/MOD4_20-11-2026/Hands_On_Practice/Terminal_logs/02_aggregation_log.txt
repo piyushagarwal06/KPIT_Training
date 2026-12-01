@@ -1,0 +1,13 @@
+Employee ID: 101
+Name: Rahul
+Address: City: Pune, State: Maharashtra
+
+Employee ID: 102
+Name: Anjali
+Address: City: Bangalore, State: Karnataka
+
+Address used independently:
+City: Pune, State: Maharashtra
+
+Compilation: Successful
+Execution: Successful

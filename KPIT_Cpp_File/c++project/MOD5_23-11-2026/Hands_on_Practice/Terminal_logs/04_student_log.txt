@@ -1,0 +1,19 @@
+roll no        : 0
+name           : unknown
+score          : 0
+specialization : not set
+
+roll no        : 21
+name           : Karan
+score          : 78.5
+specialization : CSE
+Karan has passed
+
+roll no        : 22
+name           : Divya
+score          : 45
+specialization : ECE
+Divya has not passed
+
+Compilation: Successful
+Execution: Successful

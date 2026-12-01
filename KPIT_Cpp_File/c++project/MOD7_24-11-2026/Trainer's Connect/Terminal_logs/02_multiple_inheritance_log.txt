@@ -1,0 +1,6 @@
+printing document
+scanning document
+copying document
+
+Compilation: Successful
+Execution: Successful

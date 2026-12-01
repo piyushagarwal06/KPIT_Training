@@ -1,0 +1,5 @@
+Enter electricity units: Total Electricity Bill: Rs. 600
+Enter annual income: Total Income Tax: Rs. 42500
+
+Compilation: Successful
+Execution: Successful

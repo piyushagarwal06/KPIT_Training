@@ -1,0 +1,7 @@
+count through const pointer = 10
+count after const_cast = 25
+
+text = hello world
+
+Compilation: Successful
+Execution: Successful

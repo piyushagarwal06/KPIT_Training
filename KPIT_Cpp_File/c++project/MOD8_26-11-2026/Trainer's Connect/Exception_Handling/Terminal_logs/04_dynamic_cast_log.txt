@@ -1,0 +1,9 @@
+bark
+meow
+
+a1 is a Dog
+tail is wagging
+a2 is not a Dog, cast returned null
+
+Compilation: Successful
+Execution: Successful

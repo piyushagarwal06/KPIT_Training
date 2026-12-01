@@ -1,0 +1,5 @@
+Enter a 3-digit number: Reverse of 3-digit number: 284
+Enter a 4-digit number: Reverse of 4-digit number: 4159
+
+Compilation: Successful
+Execution: Successful

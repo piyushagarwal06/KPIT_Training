@@ -1,0 +1,8 @@
+Motion sensor readings
+Accelerometer [g] | x 0.10 y -0.20 z 9.75 | magnitude 9.75 | roll -1.18 pitch -0.59 yaw 153.43
+Gyroscope [deg/s] | x 12.50 y -4.00 z 0.50 | magnitude 13.13 | roll -17.73 pitch -72.13 yaw 107.74
+Magnetometer [uT] | x 22.00 y 14.00 z -38.00 | magnitude 46.09 | roll 17.68 pitch -28.51 yaw 57.53
+After updating accelerometer axes
+Accelerometer [g] | x 0.30 y 0.40 z 9.60 | magnitude 9.61 | roll 2.38 pitch -1.79 yaw 36.87
+Free fall: no
+Heading: 32.47 degrees

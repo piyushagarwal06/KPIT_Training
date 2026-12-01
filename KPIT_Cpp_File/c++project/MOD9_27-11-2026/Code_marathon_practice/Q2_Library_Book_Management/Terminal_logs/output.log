@@ -1,0 +1,15 @@
+Library stock
+Book 201 (Introduction to Algorithms by Cormen) | available 5 | issued 0
+Book 202 (Computer Networks by Tanenbaum) | available 2 | issued 0
+Book 203 (Database System Concepts by Silberschatz) | available 0 | issued 0
+Issue 3 copies of book 201 -> accepted
+Issue 3 copies of book 202 -> rejected
+Issue 1 copy of book 203 -> rejected
+Issue 0 copies of book 202 -> rejected
+Return 1 copy of book 201 -> accepted
+Return 5 copies of book 201 -> rejected
+Library stock after transactions
+Book 201 (Introduction to Algorithms by Cormen) | available 3 | issued 2
+Book 202 (Computer Networks by Tanenbaum) | available 2 | issued 0
+Book 203 (Database System Concepts by Silberschatz) | available 0 | issued 0
+Book 202 details: id 202 title Computer Networks author Tanenbaum

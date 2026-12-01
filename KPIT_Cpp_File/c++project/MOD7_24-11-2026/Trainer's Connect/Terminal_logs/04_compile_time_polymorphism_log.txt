@@ -1,0 +1,6 @@
+add of two ints    = 5
+add of two doubles = 6
+add of three ints  = 6
+
+Compilation: Successful
+Execution: Successful

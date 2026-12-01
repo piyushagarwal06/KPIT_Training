@@ -1,0 +1,13 @@
+t1 = 10:20:30
+t2 = 1:5:10
+t1 + t2 = 11:25:40
+t1 + 10 = 10:20:40
+++t1 = 10:20:31
+t1++ = 10:20:31
+t1 now = 10:20:32
+t1 == t2 ? 0
+enter hours minutes seconds :
+you entered 11:22:33
+
+Compilation: Successful
+Execution: Successful

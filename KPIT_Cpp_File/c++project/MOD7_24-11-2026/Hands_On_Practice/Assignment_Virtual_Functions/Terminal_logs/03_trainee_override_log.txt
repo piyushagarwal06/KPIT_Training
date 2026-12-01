@@ -1,0 +1,15 @@
+name = Ramesh
+payroll = 50000
+appraisal = good
+
+name = Neha
+payroll = 28000
+appraisal = trainee, under review
+
+through base pointer
+name = Neha
+payroll = 28000
+appraisal = trainee, under review
+
+Compilation: Successful
+Execution: Successful

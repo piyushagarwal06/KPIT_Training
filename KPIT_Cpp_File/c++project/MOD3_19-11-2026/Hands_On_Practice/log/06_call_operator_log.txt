@@ -1,0 +1,6 @@
+double of 10 = 20
+triple of 10 = 30
+sum = 25
+
+Compilation: Successful
+Execution: Successful

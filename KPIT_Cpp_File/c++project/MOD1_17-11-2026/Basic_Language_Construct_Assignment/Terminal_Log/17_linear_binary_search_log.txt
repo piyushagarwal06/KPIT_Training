@@ -1,0 +1,8 @@
+Enter number of elements: 
+Enter elements: 
+Enter element to search: 
+Linear Search: Found at index 3
+Binary Search: Found at index 4 in sorted array
+
+Compilation: Successful
+Execution: Successful

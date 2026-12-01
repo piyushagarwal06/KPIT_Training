@@ -1,0 +1,6 @@
+Enter three sides: Formation of triangle is possible
+It is a Scalene triangle
+It is also a Right-angled triangle
+
+Compilation: Successful
+Execution: Successful

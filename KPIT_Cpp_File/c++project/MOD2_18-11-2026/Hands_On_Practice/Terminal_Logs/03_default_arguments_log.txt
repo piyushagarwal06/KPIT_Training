@@ -1,0 +1,7 @@
+Hello, Rahul!
+Good Morning, Anjali!
+power(3) = 9
+power(2, 5) = 32
+
+Compilation: Successful
+Execution: Successful

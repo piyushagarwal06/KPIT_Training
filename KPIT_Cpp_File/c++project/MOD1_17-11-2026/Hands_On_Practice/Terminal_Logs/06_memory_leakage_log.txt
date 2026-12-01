@@ -1,0 +1,6 @@
+Value: 100
+The allocated memory was not deleted before losing the pointer.
+This demonstrates a memory leak.
+
+Compilation: Successful
+Execution: Successful

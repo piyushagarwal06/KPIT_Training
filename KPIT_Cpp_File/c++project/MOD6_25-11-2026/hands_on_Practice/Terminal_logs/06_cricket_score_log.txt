@@ -1,0 +1,11 @@
+balls = 0, runs = 0
+current run rate = 0
+
+balls = 6, runs = 13
+current run rate = 13
+
+balls = 31, runs = 88
+current run rate = 17.0323
+
+Compilation: Successful
+Execution: Successful

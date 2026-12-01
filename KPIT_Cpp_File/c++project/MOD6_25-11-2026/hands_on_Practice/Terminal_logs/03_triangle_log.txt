@@ -1,0 +1,22 @@
+sides = 3, 4, 5
+perimeter = 12
+area = 6
+type = scalene
+
+sides = 5, 5, 5
+perimeter = 15
+area = 10.8253
+type = equilateral
+
+sides = 6, 6, 8
+perimeter = 20
+area = 17.8885
+type = isosceles
+
+sides = 2, 3, 10
+perimeter = 15
+area = not possible
+type = not a triangle
+
+Compilation: Successful
+Execution: Successful

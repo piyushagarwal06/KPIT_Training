@@ -1,0 +1,6 @@
+(2, 5)
+(7, 9)
+p1 and p2 are (2, 5) and (7, 9)
+
+Compilation: Successful
+Execution: Successful

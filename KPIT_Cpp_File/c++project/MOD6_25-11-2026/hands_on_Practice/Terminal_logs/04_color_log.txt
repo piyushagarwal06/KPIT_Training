@@ -1,0 +1,13 @@
+r = 0, g = 0, b = 0
+
+r = 255, g = 128, b = 0
+after invert : r = 0, g = 127, b = 255
+
+r = 30, g = 144, b = 255
+after invert : r = 225, g = 111, b = 0
+
+r = 255, g = 0, b = 0
+after invert : r = 0, g = 255, b = 255
+
+Compilation: Successful
+Execution: Successful

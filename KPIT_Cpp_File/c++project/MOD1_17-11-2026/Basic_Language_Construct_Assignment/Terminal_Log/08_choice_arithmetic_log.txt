@@ -1,0 +1,8 @@
+1. Add
+2. Subtract
+3. Multiply
+4. Divide
+Enter your choice (1-4): Enter two numbers: Result: 60
+
+Compilation: Successful
+Execution: Successful

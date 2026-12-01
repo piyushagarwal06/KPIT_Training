@@ -1,0 +1,10 @@
+price as double = 199.75
+price as int    = 199
+
+7 / 2 without cast = 3
+7 / 2 with cast    = 3.5
+
+letter as number = 65
+
+Compilation: Successful
+Execution: Successful

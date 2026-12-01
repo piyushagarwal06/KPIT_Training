@@ -1,0 +1,7 @@
+
+
+Today is Wednesday
+Day number: 2
+
+Compilation: Successful
+Execution: Successful

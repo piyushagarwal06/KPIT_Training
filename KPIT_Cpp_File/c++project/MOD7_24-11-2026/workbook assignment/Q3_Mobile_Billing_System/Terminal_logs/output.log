@@ -1,0 +1,9 @@
+Mobile billing operations
+Prepaid call 30 min -> connected
+Prepaid call 300 min -> rejected
+Prepaid recharge 100.00 -> accepted
+Postpaid call 45 min -> connected
+Postpaid bill payment 200.00 -> accepted
+Customer summary
+Prepaid [7001] Anita Rao | talk time 30 min | balance 273.00 | outstanding 0.00
+Postpaid [7002] Vikram Shah | talk time 45 min | balance 0.00 | outstanding 253.00

@@ -1,0 +1,17 @@
+city        : unknown (NA)
+temperature : 0 C
+humidity    : 0 %
+pressure    : 0 hPa
+
+city        : Delhi (DEL)
+temperature : 31.5 C
+humidity    : 68 %
+pressure    : 1008 hPa
+
+city        : Mumbai (MUM)
+temperature : 27.2 C
+humidity    : 82 %
+pressure    : 1012 hPa
+
+Compilation: Successful
+Execution: Successful

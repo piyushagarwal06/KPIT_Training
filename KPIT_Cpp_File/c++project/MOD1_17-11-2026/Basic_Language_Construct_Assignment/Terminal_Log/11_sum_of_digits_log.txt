@@ -1,0 +1,4 @@
+Enter a number: Sum of digits in 4567 = 22
+
+Compilation: Successful
+Execution: Successful

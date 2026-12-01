@@ -1,0 +1,22 @@
+Default constructor:
+Speed: 0 km/h
+RPM: 0
+Fuel Level: 0 %
+
+Parameterized constructor:
+Speed: 80 km/h
+RPM: 2500
+Fuel Level: 60 %
+
+Copy constructor:
+Speed: 80 km/h
+RPM: 2500
+Fuel Level: 60 %
+
+After update:
+Speed: 100 km/h
+RPM: 3200
+Fuel Level: 45 %
+
+Compilation: Successful
+Execution: Successful

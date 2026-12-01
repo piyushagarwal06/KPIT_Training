@@ -1,0 +1,12 @@
+account 0 (unknown) balance = 0
+account 1001 (Ravi Kumar) balance = 5000
+credited 1500
+account 1001 (Ravi Kumar) balance = 6500
+debited 2000
+account 1001 (Ravi Kumar) balance = 4500
+debit failed, balance is only 4500
+credit failed, amount must be positive
+account 1001 (Ravi Kumar) balance = 4500
+
+Compilation: Successful
+Execution: Successful

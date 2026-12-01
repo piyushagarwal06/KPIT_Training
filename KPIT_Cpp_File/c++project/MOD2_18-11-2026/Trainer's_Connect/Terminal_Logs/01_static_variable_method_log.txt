@@ -1,0 +1,6 @@
+Total objects created: 0
+Total objects created: 1
+Total objects created: 3
+
+Compilation: Successful
+Execution: Successful

@@ -1,0 +1,13 @@
+Result sheet
+Roll 1 (Anita Rao) | marks 88.00, 91.00, 79.00 | total 258.00 | average 86.00 | grade Distinction
+Roll 2 (Vikram Shah) | marks 64.00, 58.50, 71.00 | total 193.50 | average 64.50 | grade First class
+Roll 3 (Meera Nair) | marks 35.00, 42.00, 28.00 | total 105.00 | average 35.00 | grade Fail
+Mark update to 95.00 for roll 2 subject 2 -> accepted
+Mark update to 120.00 for roll 2 subject 1 -> rejected
+Mark update for subject 7 -> rejected
+Mark update to 55.00 for roll 3 subject 3 -> accepted
+Result sheet after updates
+Roll 1 (Anita Rao) | marks 88.00, 91.00, 79.00 | total 258.00 | average 86.00 | grade Distinction
+Roll 2 (Vikram Shah) | marks 64.00, 58.50, 95.00 | total 217.50 | average 72.50 | grade First class
+Roll 3 (Meera Nair) | marks 35.00, 42.00, 55.00 | total 132.00 | average 44.00 | grade Pass
+Roll 1 subject 1 mark: 88.00

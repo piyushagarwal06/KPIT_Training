@@ -1,0 +1,12 @@
+name = Aarav
+age = 20
+roll no = 45
+course = B.Tech CSE
+
+name = Nisha
+age = 32
+emp id = 7102
+salary = 68000
+
+Compilation: Successful
+Execution: Successful

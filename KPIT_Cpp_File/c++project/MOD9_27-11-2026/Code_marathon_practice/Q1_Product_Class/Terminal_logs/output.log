@@ -1,0 +1,13 @@
+Product catalogue
+Product 101 (Laptop) | price 55000.00 | quantity 3 | total 165000.00
+Product 102 (Headset) | price 2400.50 | quantity 12 | total 28806.00
+Product 103 (Keyboard) | price 1450.00 | quantity 8 | total 11600.00
+Price update for product 102 -> accepted
+Price update to -500.00 for product 102 -> rejected
+Quantity update to 20 for product 103 -> accepted
+Quantity update to -4 for product 103 -> rejected
+Catalogue after updates
+Product 101 (Laptop) | price 55000.00 | quantity 3 | total 165000.00
+Product 102 (Headset) | price 2150.00 | quantity 12 | total 25800.00
+Product 103 (Keyboard) | price 1450.00 | quantity 20 | total 29000.00
+Getters of product 101: id 101 name Laptop price 55000.00 quantity 3

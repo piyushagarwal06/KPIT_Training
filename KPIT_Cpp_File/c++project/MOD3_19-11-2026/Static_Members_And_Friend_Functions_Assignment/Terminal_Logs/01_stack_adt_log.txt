@@ -1,0 +1,10 @@
+Pushed: 10
+Pushed: 20
+Pushed: 30
+Stack elements: 30 20 10 
+Top element: 30
+Popped: 30
+Stack elements: 20 10
+
+Compilation: Successful
+Execution: Successful

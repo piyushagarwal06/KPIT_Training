@@ -1,0 +1,21 @@
+id     : 0
+name   : unknown
+age    : 0
+gender : not set
+
+id     : 101
+name   : Anita
+age    : 28
+gender : female
+
+copy of p2
+id     : 101
+name   : Anita Sharma
+age    : 30
+gender : female
+
+age 200 is not valid
+name of p3 is Anita Sharma
+
+Compilation: Successful
+Execution: Successful

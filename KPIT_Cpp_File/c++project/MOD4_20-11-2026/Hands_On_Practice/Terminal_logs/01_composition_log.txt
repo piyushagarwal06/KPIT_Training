@@ -1,0 +1,10 @@
+Car Brand: Toyota
+Engine Type: Petrol
+Horsepower: 150
+
+Car Brand: Tesla
+Engine Type: Electric
+Horsepower: 300
+
+Compilation: Successful
+Execution: Successful

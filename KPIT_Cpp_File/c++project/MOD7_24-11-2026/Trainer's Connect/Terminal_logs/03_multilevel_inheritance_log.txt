@@ -1,0 +1,8 @@
+model = GT Line
+speed = 220 kmph
+model = GT Line
+speed = 220 kmph
+turbo = yes
+
+Compilation: Successful
+Execution: Successful

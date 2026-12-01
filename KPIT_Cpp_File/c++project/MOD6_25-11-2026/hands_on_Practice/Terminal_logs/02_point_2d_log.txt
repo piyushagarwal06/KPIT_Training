@@ -1,0 +1,17 @@
+(0, 0)
+distance = 0 -> origin
+
+(3, 4)
+distance = 5 -> first quadrant
+
+(-2, 5)
+distance = 5.38516 -> second quadrant
+
+(-6, -1)
+distance = 6.08276 -> third quadrant
+
+(0, 7)
+distance = 7 -> on y axis
+
+Compilation: Successful
+Execution: Successful

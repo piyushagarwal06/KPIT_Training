@@ -1,0 +1,17 @@
+Default constructor:
+Employee ID: 0
+Name: Unknown
+Salary: 0
+
+Parameterized constructor:
+Employee ID: 101
+Name: Rahul
+Salary: 55000
+
+Copy constructor:
+Employee ID: 101
+Name: Rahul
+Salary: 55000
+
+Compilation: Successful
+Execution: Successful

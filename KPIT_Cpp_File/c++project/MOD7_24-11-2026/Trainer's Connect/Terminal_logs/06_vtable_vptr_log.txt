@@ -1,0 +1,12 @@
+size of Base object    = 8 bytes
+size of Derived object = 8 bytes
+
+vptr inside the object = 0x1133f40
+vtable entry 0 = 0x1046d60
+vtable entry 1 = 0x1046cc0
+
+Derived show
+Base display
+
+Compilation: Successful
+Execution: Successful

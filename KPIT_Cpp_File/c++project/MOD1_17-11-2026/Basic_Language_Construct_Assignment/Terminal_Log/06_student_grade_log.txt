@@ -1,0 +1,4 @@
+Enter student marks (0-100): Grade: B
+
+Compilation: Successful
+Execution: Successful
